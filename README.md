@@ -1,4 +1,4 @@
-8-bit computer in Verilog
+8-bit computer in Verilog 
 =========================
 
 This project contains:
